@@ -1,6 +1,6 @@
 let overlayVisible = false;
 
-function showOverlay() {
+const showOverlay = () => {
   if (overlayVisible) return;
   overlayVisible = true;
 
@@ -23,15 +23,15 @@ function showOverlay() {
 
       document.body.appendChild(overlay);
     });
-}
+};
 
-function hideOverlay() {
+const hideOverlay = () => {
   const overlay = document.getElementById('kuro-tab-switcher-overlay');
   if (overlay) {
     overlay.remove();
     overlayVisible = false;
   }
-}
+};
 
 document.addEventListener('keydown', (e) => {
   if (e.altKey && e.key.toLowerCase() === 'q') {
